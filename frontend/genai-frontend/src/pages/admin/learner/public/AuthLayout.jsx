@@ -1,4 +1,4 @@
-import GenAIIllustration from '../../components/GenAIIllustration.jsx'
+import GenAIIllustration from '../../../../components/GenAIIllustration.jsx'
 import PublicNavbar from './PublicNavbar.jsx'
 
 function AuthLayout({ children }) {

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import Brand from '../../components/Brand.jsx'
+import Brand from '../../../../components/Brand.jsx'
 import './PublicNavbar.css'
 
 function PublicNavbar() {

@@ -1,5 +1,5 @@
 import LearnerNavbar from './LearnerNavbar.jsx'
-import UiIcon from '../../components/UiIcon.jsx'
+import UiIcon from '../../../components/UiIcon.jsx'
 
 const learnerTopics = [
   {

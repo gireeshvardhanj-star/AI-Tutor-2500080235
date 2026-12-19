@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
-import Brand from '../../components/Brand.jsx'
-import UiIcon from '../../components/UiIcon.jsx'
-import '../../components/RoleNavbar.css'
+import Brand from '../../../components/Brand.jsx'
+import UiIcon from '../../../components/UiIcon.jsx'
+import '../../../components/RoleNavbar.css'
 
 const learnerLinks = [
   { label: 'Home', path: '/learner', page: 'home', icon: 'home' },
