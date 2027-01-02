@@ -1,0 +1,8 @@
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.DS_Store
+node_modules/
+backend/chroma_db/
+backend/ragdocuments/*StudentList.csv
